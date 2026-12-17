@@ -1,7 +1,7 @@
 # Hi, I'm Emil 👋
-I'm an aspiring developer from Denmark 🇩🇰 currently working as an intern at [CargoFlux](https://cargoflux.com) where I work with Ruby on Rails. I'm passionate about all things software and open-source. I enjoy learning about the intricacies of software, and inventive/optimized solutions.
+I'm a developer from Denmark 🇩🇰 currently working as a developer at [CargoFlux](https://cargoflux.com) where I work with Ruby on Rails. I'm passionate about all things software and open-source. I enjoy learning about the intricacies of software, and inventive/optimized solutions.
 
-I was a student at AspIT Copenhagen for 2 years, here I studied - and fell in love with - web development, and to a lesser extent Python and .NET.
+I was a student at AspIT Copenhagen for 3 years, here I studied - and fell in love with - web development, and to a lesser extent Python and .NET.
 
 My favorite technologies to work with are GNU/Linux 🐧 (including shell scripts), Svelte/SvelteKit 🧰, Python 🐍, and other web frameworks 🌐, though I am eager to learn other technologies as well. I'm fluent in both English and Danish, and I'm learning other Scandinavian languages.
 
